@@ -20,10 +20,6 @@ export const Login = () => {
       (value) => value !== ""
     );
 
-    if (!isFormDataFilled) {
-      errorToast("All fields are required");
-      return;
-    }
 
     setLoading(true);
     try {
@@ -64,7 +60,7 @@ export const Login = () => {
   return (
     <div className="pb-12">
       <h1 className="text-xl text-[#2272C3] font-extrabold text-center my-12">
-      Equipment Distribution System
+     LIBRARY MANAGEMENT
       </h1>
       <div className="flex flex-col items-center mt-8 border w-full md:w-[35vw] mx-auto py-8 px-16">
         <h1 className="font-black text-black mb-4 text-xl">Login</h1>
